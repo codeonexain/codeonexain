@@ -11,7 +11,7 @@
 <br/><br/>
 
 <a href="https://faizanbasheer.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-faizanbasheer.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f172a" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f172a" alt="Portfolio" />
 </a>
 <a href="https://github.com/codeonexain">
   <img src="https://img.shields.io/badge/Software%20Engineer-Strug%20Inc-6366f1?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0f172a" alt="Strug Inc" />
@@ -28,7 +28,7 @@
 
 - 💼 **Software Engineer at Strug Inc** — designing and shipping production backends, web platforms, and cross-platform mobile apps.
 - 🎓 **3rd Year Computer Science Student at FAST-NUCES** — focused on systems programming, distributed architectures, and applied AI.
-- 🌐 **Portfolio** — explore my work and projects at **[faizanbasheer.vercel.app](https://faizanbasheer.vercel.app)**.
+- 🌐 **Explore my work** — check out my **[Portfolio](https://faizanbasheer.vercel.app)** for live projects and case studies.
 - ⚡ **Engineering Focus** — real-time WebRTC & SFU systems, Kubernetes microservices, RAG pipelines, and supply-chain / zero-trust security.
 
 ---
