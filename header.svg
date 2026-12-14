@@ -1,56 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250">
   <defs>
+    <!-- Seamless GitHub Dark Surface Gradient -->
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090d16" />
-      <stop offset="50%" stop-color="#0f172a" />
-      <stop offset="100%" stop-color="#0a1628" />
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0d1117" />
     </linearGradient>
-    <radialGradient id="glowLeft" cx="15%" cy="25%" r="55%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+
+    <!-- Dual Ambient Aura -->
+    <radialGradient id="glowCyan" cx="18%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glowRight" cx="85%" cy="75%" r="50%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    <radialGradient id="glowViolet" cx="82%" cy="78%" r="52%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
     </radialGradient>
+
+    <!-- Typography & Border Gradients -->
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#f8fafc" />
-      <stop offset="65%" stop-color="#e2e8f0" />
-      <stop offset="100%" stop-color="#7dd3fc" />
+      <stop offset="55%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#a5b4fc" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.35" />
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.38" />
+      <stop offset="50%" stop-color="#30363d" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.38" />
     </linearGradient>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1" />
+
+    <!-- Subtle Dot Matrix -->
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#8b949e" opacity="0.14" />
     </pattern>
   </defs>
 
-  <rect width="1200" height="240" rx="18" fill="url(#bg)" />
-  <rect width="1200" height="240" rx="18" fill="url(#grid)" />
-  <rect width="1200" height="240" rx="18" fill="url(#glowLeft)" />
-  <rect width="1200" height="240" rx="18" fill="url(#glowRight)" />
-  <rect x="1" y="1" width="1198" height="238" rx="17" fill="none" stroke="url(#borderGrad)" stroke-width="1.2" />
+  <!-- Base -->
+  <rect width="1200" height="250" rx="16" fill="url(#bg)" />
+  <rect width="1200" height="250" rx="16" fill="url(#dots)" />
+  <rect width="1200" height="250" rx="16" fill="url(#glowCyan)" />
+  <rect width="1200" height="250" rx="16" fill="url(#glowViolet)" />
+  <rect x="1" y="1" width="1198" height="248" rx="15" fill="none" stroke="url(#borderGrad)" stroke-width="1.2" />
 
-  <!-- Subtle Status Pill -->
-  <g transform="translate(495, 38)">
-    <rect x="0" y="0" width="210" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" />
-    <circle cx="18" cy="14" r="3.5" fill="#10b981" />
-    <text x="114" y="18.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#cbd5e1">BUILDING IN PUBLIC</text>
+  <!-- Subtle Corner Accents -->
+  <path d="M 28 48 L 28 28 L 48 28" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M 1152 28 L 1172 28 L 1172 48" fill="none" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M 28 202 L 28 222 L 48 222" fill="none" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M 1152 222 L 1172 222 L 1172 202" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Status Pill -->
+  <g transform="translate(492, 38)">
+    <rect x="0" y="0" width="216" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="20" cy="14" r="3.5" fill="#10b981" />
+    <text x="116" y="18.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#c9d1d9">BUILDING IN PUBLIC</text>
   </g>
 
   <!-- Name -->
-  <text x="600" y="128" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="52" font-weight="700" letter-spacing="-1" fill="url(#titleGrad)">
+  <text x="600" y="132" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.2" fill="url(#titleGrad)">
     Faizan Basheer
   </text>
 
-  <!-- Role & University -->
-  <text x="600" y="172" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="400" letter-spacing="0.4" fill="#94a3b8">
+  <!-- Subtitle -->
+  <text x="600" y="176" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="400" letter-spacing="0.4" fill="#8b949e">
     Software Engineer @ Strug Inc  ·  3rd Year CS @ FAST-NUCES
   </text>
 
-  <!-- Subtle Accent Line -->
-  <line x1="520" y1="198" x2="680" y2="198" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.5" stroke-linecap="round" />
+  <!-- Gradient Divider -->
+  <line x1="420" y1="204" x2="780" y2="204" stroke="url(#accentLine)" stroke-width="1.5" stroke-linecap="round" />
 </svg>

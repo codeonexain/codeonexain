@@ -10,10 +10,10 @@
 
 <br/>
 
-<!-- Clean Pill Badges (single-line Markdown so zero underline artifacts) -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-0ea5e9?style=flat&logo=safari&logoColor=white)](https://faizanbasheer.vercel.app)
-[![Strug Inc](https://img.shields.io/badge/Software%20Engineer-Strug%20Inc-1e293b?style=flat&labelColor=0f172a)](https://github.com/codeonexain)
-[![FAST-NUCES](https://img.shields.io/badge/3rd%20Year%20CS-FAST--NUCES-1e293b?style=flat&labelColor=0f172a)](https://github.com/codeonexain)
+<!-- Clean Theme-Matched Pill Badges -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-0284c7?style=flat&logo=safari&logoColor=white)](https://faizanbasheer.vercel.app)
+[![Strug Inc](https://img.shields.io/badge/Software%20Engineer-Strug%20Inc-161b22?style=flat&labelColor=0d1117&color=6366f1)](https://github.com/codeonexain)
+[![FAST-NUCES](https://img.shields.io/badge/3rd%20Year%20CS-FAST--NUCES-161b22?style=flat&labelColor=0d1117&color=10b981)](https://github.com/codeonexain)
 
 </div>
 
