@@ -53,20 +53,27 @@
 
 ---
 
-### 📈 GitHub Activity & Contribution Graph
+### 📊 GitHub Stats
 
 <div align="center">
 
-<!-- Contribution Activity Graph -->
-<a href="https://github.com/codeonexain">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codeonexain&bg_color=0d1117&color=38bdf8&line=0284c7&point=f8fafc&area=true&hide_border=true&radius=10" width="96%" alt="GitHub Activity Graph" />
-</a>
+<p align="center">
+  <img src="https://yourinsights.vercel.app/api/insight?username=codeonexain&theme=github_dark&graph=false&languages=true&streak=true&stats=true&header=true&summary=true&profile=true" alt="GitHub Insights" />
+</p>
 
-<br/><br/>
+<br/>
 
-<!-- Streak & Stats Side-by-Side -->
-<img src="https://streak-stats.demolab.com?user=codeonexain&theme=tokyo-night&hide_border=true&background=0d1117&ring=38bdf8&fire=f59e0b&currStreakLabel=38bdf8" height="175" alt="GitHub Streak" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codeonexain&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" height="175" alt="Top Languages" />
+![Profile Views](https://komarev.com/ghpvc/?username=codeonexain&style=for-the-badge)
+
+</div>
+
+---
+
+### 🏆 GitHub Trophies
+
+<div align="center">
+
+![trophy](https://trophygh.kolioaris.xyz/?username=codeonexain&theme=dark)
 
 </div>
 
