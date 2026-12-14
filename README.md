@@ -11,13 +11,13 @@
 <br/><br/>
 
 <a href="https://faizanbasheer.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f172a" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://github.com/codeonexain">
-  <img src="https://img.shields.io/badge/Software%20Engineer-Strug%20Inc-6366f1?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0f172a" alt="Strug Inc" />
+  <img src="https://img.shields.io/badge/Software%20Engineer-Strug%20Inc-1e293b?style=for-the-badge&labelColor=0f172a" alt="Strug Inc" />
 </a>
 <a href="https://github.com/codeonexain">
-  <img src="https://img.shields.io/badge/FAST--NUCES-3rd%20Year%20CS-10b981?style=for-the-badge&logo=academia&logoColor=white&labelColor=0f172a" alt="FAST-NUCES" />
+  <img src="https://img.shields.io/badge/3rd%20Year%20CS-FAST--NUCES-1e293b?style=for-the-badge&labelColor=0f172a" alt="FAST-NUCES" />
 </a>
 
 </div>
@@ -28,7 +28,7 @@
 
 - 💼 **Software Engineer at Strug Inc** — designing and shipping production backends, web platforms, and cross-platform mobile apps.
 - 🎓 **3rd Year Computer Science Student at FAST-NUCES** — focused on systems programming, distributed architectures, and applied AI.
-- 🌐 **Explore my work** — check out my **[Portfolio](https://faizanbasheer.vercel.app)** for live projects and case studies.
+- 🌐 **Explore my work** — view selected projects and case studies on my **[Portfolio](https://faizanbasheer.vercel.app)**.
 - ⚡ **Engineering Focus** — real-time WebRTC & SFU systems, Kubernetes microservices, RAG pipelines, and supply-chain / zero-trust security.
 
 ---
