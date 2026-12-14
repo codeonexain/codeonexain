@@ -13,7 +13,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-FaizanPortfolio-0284c7?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/codeonexain/FaizanPortfolio)
 [![Strug Inc](https://img.shields.io/badge/Strug%20Inc-Software%20Engineer-4f46e5?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/codeonexain)
 [![FAST-NUCES](https://img.shields.io/badge/FAST--NUCES-3rd%20Year%20CS-059669?style=for-the-badge&logo=academia&logoColor=white)](https://github.com/codeonexain)
-[![Profile Views](https://komarev.com/ghpvc/?username=codeonexain&style=for-the-badge&color=0f172a&label=VIEWS)](https://github.com/codeonexain)
 
 </div>
 
@@ -60,20 +59,6 @@
 <p align="center">
   <img src="https://yourinsights.vercel.app/api/insight?username=codeonexain&theme=github_dark&graph=false&languages=true&streak=true&stats=true&header=true&summary=true&profile=true" alt="GitHub Insights" />
 </p>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=codeonexain&style=for-the-badge)
-
-</div>
-
----
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-
-![trophy](https://trophygh.kolioaris.xyz/?username=codeonexain&theme=dark)
 
 </div>
 
