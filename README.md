@@ -1,15 +1,16 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:0284c7&height=210&section=header&text=Faizan%20Basheer&fontSize=48&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%40%20Strug%20Inc%20%E2%80%A2%203rd%20Year%20CS%20%40%20FAST-NUCES&descAlignY=63&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:0284c7&height=215&section=header&text=Faizan%20Basheer&fontSize=50&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%40%20Strug%20Inc%20%E2%80%A2%203rd%20Year%20CS%20%40%20FAST-NUCES&descAlignY=63&descSize=16" width="100%" />
 
 <!-- Typing Subtitle -->
 <a href="https://faizanbasheer.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Distributed+Backends+%26+Real-Time+WebRTC+Systems;Agentic+AI+Platforms+%26+RAG+Pipelines;Cross-Platform+Flutter%2C+Kotlin+%26+Next.js+Apps;Supply-Chain+%26+Zero-Trust+Security+Tooling" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Architecting+Distributed+Backends+%26+Real-Time+Systems;Building+Agentic+AI+Platforms+%26+RAG+Pipelines;Shipping+Cross-Platform+Mobile+%26+Web+Products;Engineering+Supply-Chain+%26+Zero-Trust+Security" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
+<!-- Clean Navigation & Role Badges -->
 <a href="https://faizanbasheer.vercel.app">
   <img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" />
 </a>
@@ -26,10 +27,19 @@
 
 ### 👨‍💻 About Me
 
-- 💼 **Software Engineer at Strug Inc** — designing and shipping production backends, web platforms, and cross-platform mobile apps.
-- 🎓 **3rd Year Computer Science Student at FAST-NUCES** — focused on systems programming, distributed architectures, and applied AI.
-- 🌐 **Explore my work** — view selected projects and case studies on my **[Portfolio](https://faizanbasheer.vercel.app)**.
-- ⚡ **Engineering Focus** — real-time WebRTC & SFU systems, Kubernetes microservices, RAG pipelines, and supply-chain / zero-trust security.
+I'm **Faizan Basheer**, a **Software Engineer at Strug Inc** and a **3rd Year Computer Science student at FAST-NUCES**. I specialize in turning complex ideas into production-grade software—spanning high-throughput backend architectures, real-time WebRTC media pipelines, applied AI/RAG systems, and cross-platform mobile and web applications.
+
+- 🌐 **Work & Case Studies:** Explore live builds on my **[Portfolio](https://faizanbasheer.vercel.app)**
+- 💼 **Currently:** Engineering scalable backend, web, and mobile systems at **Strug Inc**
+- 🎓 **Academics:** 3rd Year CS at **FAST-NUCES** — systems programming, OS, networks, and applied AI
+
+---
+
+### ⚡ Core Engineering Pillars
+
+| ⚙️ Backend & Distributed Systems | 🧠 Applied AI & Security | 📱 Cross-Platform Products |
+| :--- | :--- | :--- |
+| Scalable APIs, microservices, PostgreSQL, Redis, Docker, Kubernetes, and real-time WebRTC / LiveKit SFUs. | Multi-agent orchestration, FastAPI RAG pipelines, supply-chain firewalls, and Zero-Trust (ZTNA) architectures. | Production mobile & web apps built with Flutter, Kotlin, Next.js, React, Angular, and Shopify Liquid. |
 
 ---
 
@@ -57,5 +67,12 @@
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:0f172a,100:020617&height=105&section=footer" width="100%" />
+
+**Open to collaborating on ambitious engineering, AI, and distributed systems projects.**  
+Visit **[Portfolio](https://faizanbasheer.vercel.app)** · Follow **[@codeonexain](https://github.com/codeonexain)**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:0f172a,100:020617&height=105&section=footer" width="100%" />
+
 </div>
