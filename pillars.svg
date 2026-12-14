@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="1200" height="175">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Backend & Distributed Systems -->
+  <g transform="translate(0, 4)">
+    <rect x="0" y="0" width="382" height="164" rx="14" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.2" />
+    <line x1="24" y1="1" x2="160" y2="1" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" />
+    <circle cx="32" cy="34" r="14" fill="#0d1117" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.2" />
+    <circle cx="32" cy="34" r="4" fill="#38bdf8" />
+    <text x="56" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Backend &amp; Distributed Systems</text>
+    <text x="22" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" fill="#8b949e">Scalable APIs, microservices, PostgreSQL,</text>
+    <text x="22" y="98" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" fill="#8b949e">Redis, Docker, Kubernetes, and real-time</text>
+    <text x="22" y="120" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" fill="#8b949e">WebRTC &amp; LiveKit SFU pipelines.</text>
+    <text x="22" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#38bdf8">NestJS · FastAPI · K8s · WebRTC</text>
+  </g>
+
+  <!-- Card 2: Applied AI & Security -->
+  <g transform="translate(409, 4)">
+    <rect x="0" y="0" width="382" height="164" rx="14" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.2" />
+    <line x1="24" y1="1" x2="160" y2="1" stroke="#818cf8" stroke-width="2" stroke-linecap="round" />
+    <circle cx="32" cy="34" r="14" fill="#0d1117" stroke="#818cf8" stroke-opacity="0.5" stroke-width="1.2" />
+    <circle cx="32" cy="34" r="4" fill="#818cf8" />
+    <text x="56" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Applied AI &amp; Security</text>
+    <text x="22" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" fill="#8b949e">Multi-agent orchestration, FastAPI RAG</text>
+    <text x="22" y="98" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" fill="#8b949e">pipelines, supply-chain firewalls, and</text>
+    <text x="22" y="120" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" fill="#8b949e">Zero-Trust (ZTNA) architectures.</text>
+    <text x="22" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#818cf8">RAG · LLMs · Firewalls · ZTNA</text>
+  </g>
+
+  <!-- Card 3: Cross-Platform Products -->
+  <g transform="translate(818, 4)">
+    <rect x="0" y="0" width="382" height="164" rx="14" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.2" />
+    <line x1="24" y1="1" x2="160" y2="1" stroke="#10b981" stroke-width="2" stroke-linecap="round" />
+    <circle cx="32" cy="34" r="14" fill="#0d1117" stroke="#10b981" stroke-opacity="0.5" stroke-width="1.2" />
+    <circle cx="32" cy="34" r="4" fill="#10b981" />
+    <text x="56" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Cross-Platform Products</text>
+    <text x="22" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" fill="#8b949e">Production mobile and web applications</text>
+    <text x="22" y="98" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" fill="#8b949e">crafted with Flutter, Kotlin, Next.js,</text>
+    <text x="22" y="120" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" fill="#8b949e">React, Angular, and Shopify Liquid.</text>
+    <text x="22" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#10b981">Flutter · Kotlin · Next.js · React</text>
+  </g>
+</svg>

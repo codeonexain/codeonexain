@@ -17,7 +17,7 @@
 
 </div>
 
----
+<img src="./divider.svg" width="100%" alt="" />
 
 ### 👨‍💻 About Me
 
@@ -27,26 +27,26 @@ I'm **Faizan Basheer**, a **Software Engineer at Strug Inc** and a **3rd Year Co
 - 💼 **Currently:** Engineering scalable backend, web, and mobile systems at **Strug Inc**
 - 🎓 **Academics:** 3rd Year CS at **FAST-NUCES** — systems programming, OS, networks, and applied AI
 
----
+<img src="./divider.svg" width="100%" alt="" />
 
 ### ⚡ Core Engineering Pillars
 
-| ⚙️ Backend & Distributed Systems | 🧠 Applied AI & Security | 📱 Cross-Platform Products |
-| :--- | :--- | :--- |
-| Scalable APIs, microservices, PostgreSQL, Redis, Docker, Kubernetes, and real-time WebRTC / LiveKit SFUs. | Multi-agent orchestration, FastAPI RAG pipelines, supply-chain firewalls, and Zero-Trust (ZTNA) architectures. | Production mobile & web apps built with Flutter, Kotlin, Next.js, React, Angular, and Shopify Liquid. |
+<div align="center">
+  <img src="./pillars.svg" width="100%" alt="Core Engineering Pillars" />
+</div>
 
----
+<img src="./divider.svg" width="100%" alt="" />
 
 ### 🛠️ Tech Stack
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,c,dart,kotlin,php&theme=dark" alt="Languages" /> |
-| **Backend, Cloud & Data** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,laravel,postgres,prisma,redis,docker,kubernetes,nginx&theme=dark" alt="Backend and Cloud" /> |
-| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=react,nextjs,angular,flutter,tailwind,androidstudio,html,css&theme=dark" alt="Frontend and Mobile" /> |
-| **Tools & Observability** | <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,vercel,grafana,prometheus&theme=dark" alt="Tools" /> |
+| ![Languages](https://img.shields.io/badge/Languages-0d1117?style=flat-square&color=38bdf8&labelColor=161b22) | <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,c,dart,kotlin,php&theme=dark" alt="Languages" /> |
+| ![Backend](https://img.shields.io/badge/Backend%20%26%20Cloud-0d1117?style=flat-square&color=818cf8&labelColor=161b22) | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,laravel,postgres,prisma,redis,docker,kubernetes,nginx&theme=dark" alt="Backend and Cloud" /> |
+| ![Frontend](https://img.shields.io/badge/Frontend%20%26%20Mobile-0d1117?style=flat-square&color=10b981&labelColor=161b22) | <img src="https://skillicons.dev/icons?i=react,nextjs,angular,flutter,tailwind,androidstudio,html,css&theme=dark" alt="Frontend and Mobile" /> |
+| ![Tools](https://img.shields.io/badge/Tools%20%26%20Ops-0d1117?style=flat-square&color=38bdf8&labelColor=161b22) | <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,vercel,grafana,prometheus&theme=dark" alt="Tools" /> |
 
----
+<img src="./divider.svg" width="100%" alt="" />
 
 ### 📊 GitHub Stats
 
@@ -58,7 +58,7 @@ I'm **Faizan Basheer**, a **Software Engineer at Strug Inc** and a **3rd Year Co
 
 </div>
 
----
+<img src="./divider.svg" width="100%" alt="" />
 
 <div align="center">
 
