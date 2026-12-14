@@ -1,25 +1,19 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:0284c7&height=215&section=header&text=Faizan%20Basheer&fontSize=50&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%40%20Strug%20Inc%20%E2%80%A2%203rd%20Year%20CS%20%40%20FAST-NUCES&descAlignY=63&descSize=16" width="100%" />
+<!-- Custom Hero Banner -->
+<img src="./header.svg" width="100%" alt="Faizan Basheer — Software Engineer @ Strug Inc · 3rd Year CS @ FAST-NUCES" />
+
+<br/>
 
 <!-- Typing Subtitle -->
-<a href="https://faizanbasheer.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Architecting+Distributed+Backends+%26+Real-Time+Systems;Building+Agentic+AI+Platforms+%26+RAG+Pipelines;Shipping+Cross-Platform+Mobile+%26+Web+Products;Engineering+Supply-Chain+%26+Zero-Trust+Security" alt="Typing SVG" />
-</a>
+<a href="https://faizanbasheer.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Architecting+Distributed+Backends+%26+Real-Time+Systems;Building+Agentic+AI+Platforms+%26+RAG+Pipelines;Shipping+Cross-Platform+Mobile+%26+Web+Products;Engineering+Supply-Chain+%26+Zero-Trust+Security" alt="Typing SVG" /></a>
 
-<br/><br/>
+<br/>
 
-<!-- Clean Navigation & Role Badges -->
-<a href="https://faizanbasheer.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://github.com/codeonexain">
-  <img src="https://img.shields.io/badge/Software%20Engineer-Strug%20Inc-1e293b?style=for-the-badge&labelColor=0f172a" alt="Strug Inc" />
-</a>
-<a href="https://github.com/codeonexain">
-  <img src="https://img.shields.io/badge/3rd%20Year%20CS-FAST--NUCES-1e293b?style=for-the-badge&labelColor=0f172a" alt="FAST-NUCES" />
-</a>
+<!-- Clean Pill Badges (single-line Markdown so zero underline artifacts) -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-0ea5e9?style=flat&logo=safari&logoColor=white)](https://faizanbasheer.vercel.app)
+[![Strug Inc](https://img.shields.io/badge/Software%20Engineer-Strug%20Inc-1e293b?style=flat&labelColor=0f172a)](https://github.com/codeonexain)
+[![FAST-NUCES](https://img.shields.io/badge/3rd%20Year%20CS-FAST--NUCES-1e293b?style=flat&labelColor=0f172a)](https://github.com/codeonexain)
 
 </div>
 
@@ -70,9 +64,5 @@ I'm **Faizan Basheer**, a **Software Engineer at Strug Inc** and a **3rd Year Co
 
 **Open to collaborating on ambitious engineering, AI, and distributed systems projects.**  
 Visit **[Portfolio](https://faizanbasheer.vercel.app)** · Follow **[@codeonexain](https://github.com/codeonexain)**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:0f172a,100:020617&height=105&section=footer" width="100%" />
 
 </div>
