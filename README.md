@@ -6,12 +6,12 @@
 <br/>
 
 <!-- Typing Subtitle -->
-<a href="https://faizanbasheer.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Architecting+Distributed+Backends+%26+Real-Time+Systems;Building+Agentic+AI+Platforms+%26+RAG+Pipelines;Shipping+Cross-Platform+Mobile+%26+Web+Products;Engineering+Supply-Chain+%26+Zero-Trust+Security" alt="Faizan Basheer Engineering Focus" /></a>
+<a href="https://faizanbasheer.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Architecting+Distributed+Backends+%26+Real-Time+Systems;Building+Agentic+AI+Platforms+%26+RAG+Pipelines;Shipping+Cross-Platform+Mobile+%26+Web+Products;Engineering+Supply-Chain+%26+Zero-Trust+Security" alt="Faizan Basheer Engineering Focus" /></a>
 
 <br/>
 
 <!-- Clean Theme-Matched Navigation & Role Badges -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-0284c7?style=flat&logo=safari&logoColor=white)](https://faizanbasheer.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0284c7?style=flat&logo=safari&logoColor=white)](https://faizanbasheer.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faizan-basheer/)
 [![Strug Inc](https://img.shields.io/badge/Software%20Engineer-Strug%20Inc-161b22?style=flat&labelColor=0d1117&color=6366f1)](https://github.com/codeonexain)
 [![FAST-NUCES](https://img.shields.io/badge/3rd%20Year%20CS-FAST--NUCES-161b22?style=flat&labelColor=0d1117&color=10b981)](https://github.com/codeonexain)
@@ -24,7 +24,7 @@
 
 I'm **Faizan Basheer** (`@codeonexain`), a **Software Engineer at Strug Inc** and a **3rd Year Computer Science student at FAST-NUCES**. I architect and ship production-grade software across **distributed backend systems**, **real-time WebRTC media pipelines**, **agentic AI & RAG platforms**, **supply-chain / zero-trust security**, and **cross-platform mobile & web apps**.
 
-- 🌐 **Portfolio & Case Studies:** **[faizanbasheer.vercel.app](https://faizanbasheer.vercel.app)**
+- 🌐 **Portfolio & Case Studies:** **[faizanbasheer.com](https://faizanbasheer.com)**
 - 💼 **Industry:** Software Engineer at **Strug Inc** — shipping scalable cloud, AI, and full-stack systems
 - 🎓 **Education:** 3rd Year Computer Science at **FAST-NUCES** — systems programming, OS, networks & AI
 - 🤝 **Connect:** **[LinkedIn](https://www.linkedin.com/in/faizan-basheer/)** · **[@codeonexain](https://github.com/codeonexain)**
@@ -80,6 +80,6 @@ I'm **Faizan Basheer** (`@codeonexain`), a **Software Engineer at Strug Inc** an
 <div align="center">
 
 **Open to collaborating on ambitious engineering, AI, and distributed systems projects.**  
-Visit **[Portfolio](https://faizanbasheer.vercel.app)** · Connect on **[LinkedIn](https://www.linkedin.com/in/faizan-basheer/)** · Follow **[@codeonexain](https://github.com/codeonexain)**
+Visit **[Portfolio](https://faizanbasheer.com)** · Connect on **[LinkedIn](https://www.linkedin.com/in/faizan-basheer/)** · Follow **[@codeonexain](https://github.com/codeonexain)**
 
 </div>
